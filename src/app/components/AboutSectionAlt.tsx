@@ -1,4 +1,4 @@
-const profileImage = "/images/profile-alt.jpg";
+const profileImage = "./images/profile-alt.jpg";
 
 export function AboutSectionAlt() {
   return (
