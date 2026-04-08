@@ -1,4 +1,4 @@
-const profileImage = "/images/profile.jpg";
+const profileImage = "./images/profile.jpg";
 
 export function AboutSection() {
   return (

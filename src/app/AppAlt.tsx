@@ -3,10 +3,10 @@ import { AboutSectionAlt } from "./components/AboutSectionAlt";
 import { ProjectCardAlt } from "./components/ProjectCardAlt";
 import { ContactSectionAlt } from "./components/ContactSectionAlt";
 
-const kasImage1 = "/images/kas-alt-1.jpg";
-const kasImage2 = "/images/kas-2.jpg";
-const kasImage3 = "/images/kas-3.jpg";
-const kasImage4 = "/images/kas-alt-4.jpg";
+const kasImage1 = "./images/kas-alt-1.jpg";
+const kasImage2 = "./images/kas-2.jpg";
+const kasImage3 = "./images/kas-3.jpg";
+const kasImage4 = "./images/kas-alt-4.jpg";
 
 export default function AppAlt() {
   const projects = [
