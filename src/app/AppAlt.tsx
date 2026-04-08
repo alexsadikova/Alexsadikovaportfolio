@@ -3,10 +3,10 @@ import { AboutSectionAlt } from "./components/AboutSectionAlt";
 import { ProjectCardAlt } from "./components/ProjectCardAlt";
 import { ContactSectionAlt } from "./components/ContactSectionAlt";
 
-import kasImage1 from "figma:asset/7671424d62786d6933a8ea17f4f96269ed7d166f.png";
-import kasImage2 from "figma:asset/f541ec114a4492186e784f6931a4e0f356586583.png";
-import kasImage3 from "figma:asset/668366454de6f3ca72e315430a563d4b3eef08f0.png";
-import kasImage4 from "figma:asset/595f0f281023fcdf449f2f35f2e7a0a8fb1b9762.png";
+const kasImage1 = "/images/kas-alt-1.jpg";
+const kasImage2 = "/images/kas-2.jpg";
+const kasImage3 = "/images/kas-3.jpg";
+const kasImage4 = "/images/kas-alt-4.jpg";
 
 export default function AppAlt() {
   const projects = [

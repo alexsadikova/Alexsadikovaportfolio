@@ -29,7 +29,7 @@ export function ProjectCard({
   // Asymmetric Layout: Large image top, two smaller below in grid
   if (layout === "asymmetric") {
     return (
-      <div className="min-h-screen bg-white p-12 md:p-16 lg:p-24 flex items-center">
+      <div className="bg-white p-12 md:p-16 lg:p-24">
         <div className="w-full">
           <div className="mb-8">
             <h4 className="text-xs tracking-[0.3em] uppercase text-gray-500 mb-4">{category}</h4>
@@ -90,7 +90,7 @@ export function ProjectCard({
   // Staggered Layout: Images at different widths with text flow
   if (layout === "staggered") {
     return (
-      <div className="min-h-screen bg-white p-12 md:p-16 lg:p-24 flex items-center">
+      <div className="bg-white p-12 md:p-16 lg:p-24">
         <div className="w-full">
           <div className="mb-12">
             <h4 className="text-xs tracking-[0.3em] uppercase text-gray-500 mb-4">{category}</h4>
@@ -192,7 +192,7 @@ export function ProjectCard({
   // Magazine Layout: Horizontal split with text integrated
   if (layout === "magazine") {
     return (
-      <div className="min-h-screen bg-white p-12 md:p-16 lg:p-24 flex items-center">
+      <div className="bg-white p-12 md:p-16 lg:p-24">
         <div className="w-full space-y-8">
           <div className="grid grid-cols-1 md:grid-cols-5 gap-6 items-end">
             <div className="md:col-span-3 bg-gray-100 flex items-center justify-center">
@@ -270,7 +270,7 @@ export function ProjectCard({
 
   if (layout === "full") {
     return (
-      <div className="min-h-screen bg-white p-12 md:p-16 lg:p-24 flex items-center">
+      <div className="bg-white p-12 md:p-16 lg:p-24">
         <div className="w-full">
           <div className="mb-8">
             <h4 className="text-xs tracking-[0.3em] uppercase text-gray-500 mb-4">{category}</h4>
@@ -345,7 +345,7 @@ export function ProjectCard({
   }
 
   return (
-    <div className={`min-h-screen bg-white p-12 md:p-16 lg:p-24 flex items-center`}>
+    <div className={`bg-white p-12 md:p-16 lg:p-24`}>
       <div className={`w-full grid md:grid-cols-2 gap-12 ${layout === "right" ? "md:grid-flow-dense" : ""}`}>
         <div className={`flex flex-col justify-center ${layout === "right" ? "md:col-start-2" : ""}`}>
           <h4 className="text-xs tracking-[0.3em] uppercase text-gray-500 mb-4">{category}</h4>

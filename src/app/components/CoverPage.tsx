@@ -28,7 +28,7 @@ export function CoverPage() {
           <p>2024 — 2026</p>
         </div>
         <div className="text-right">
-          <p>sasha.sadikova@gmail.com</p>
+          <a href="mailto:sasha.sadikova@gmail.com" className="hover:underline">sasha.sadikova@gmail.com</a>
         </div>
       </footer>
     </div>
