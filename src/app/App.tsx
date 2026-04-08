@@ -1,21 +1,21 @@
-import kasImage1 from "figma:asset/18819bf9ef3347d3c85fd1f670ea5f675a17d613.png";
-import kasImage2 from "figma:asset/f541ec114a4492186e784f6931a4e0f356586583.png";
-import kasImage3 from "figma:asset/668366454de6f3ca72e315430a563d4b3eef08f0.png";
-import kasImage4 from "figma:asset/d1bddc69144c4224e031c27c38dc4c4c6291864e.png";
-import kasImage5 from "figma:asset/6437c3f552cdcdf377570f3cb7e1aff4c884c1cc.png";
-import coastalImage1 from "figma:asset/118f5f1ea8c872f21d1d0e85e15dcf7a999e901e.png";
-import urbanImage2 from "figma:asset/aaebadc1df3189e2062efa64f1faa896e5b71035.png";
-import urbanImage3 from "figma:asset/4c1cc8757e851d7e8ea98912ff6bafd5321c54c6.png";
-import studioBairesImage from "figma:asset/5aea7ff7046b7f8ee95c0420741677ed036b10bb.png";
-import quietWeightImage1 from "figma:asset/fcf858616c99b63e468375ae16015a649ab0bb13.png";
-import quietWeightCorridor from "../imports/23.jpg";
-import quietWeightBedroom from "../imports/1.1.jpg";
-import quietWeightLaundry from "../imports/19.jpg";
-import officeImage4 from "figma:asset/b648c3a4566ed2a1e5ac9ca104175b389531d3ce.png";
-import officeImage5 from "figma:asset/ecae02e35ae64db99b7948133040f4de1f8d593f.png";
-import officeImage6 from "figma:asset/de99f7adc6684c5042561849409bac47d3626f54.png";
-import officeImage7 from "figma:asset/fd6e10eb71389b6b64d07e049008e4be16ee1400.png";
-import laoLeeImage1 from "figma:asset/88a78148dce67af61aab90ed212eb085af5a4280.png";
+const kasImage1 = "/images/kas-1.jpg";
+const kasImage2 = "/images/kas-2.jpg";
+const kasImage3 = "/images/kas-3.jpg";
+const kasImage4 = "/images/kas-4.jpg";
+const kasImage5 = "/images/kas-5.jpg";
+const coastalImage1 = "/images/coastal-1.jpg";
+const urbanImage2 = "/images/urban-2.jpg";
+const urbanImage3 = "/images/urban-3.jpg";
+const studioBairesImage = "/images/studio-baires.jpg";
+const quietWeightImage1 = "/images/quiet-weight-1.jpg";
+const quietWeightCorridor = "/images/quiet-weight-corridor.jpg";
+const quietWeightBedroom = "/images/quiet-weight-bedroom.jpg";
+const quietWeightLaundry = "/images/quiet-weight-laundry.jpg";
+const officeImage4 = "/images/office-4.jpg";
+const officeImage5 = "/images/office-5.jpg";
+const officeImage6 = "/images/office-6.jpg";
+const officeImage7 = "/images/office-7.jpg";
+const laoLeeImage1 = "/images/lao-lee-1.jpg";
 import { CoverPage } from './components/CoverPage';
 import { AboutSection } from './components/AboutSection';
 import { ProjectShowcase } from './components/ProjectShowcase';
@@ -74,8 +74,8 @@ export default function App() {
       images: [
         quietWeightImage1,
         quietWeightLaundry,
-        quietWeightBedroom,
         quietWeightCorridor,
+        quietWeightBedroom,
       ],
       layout: "staggered" as const,
       technicalProjectUrl: "https://heyzine.com/flip-book/98668b36f1.html",

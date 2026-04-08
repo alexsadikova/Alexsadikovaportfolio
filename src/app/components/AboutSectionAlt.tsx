@@ -1,4 +1,4 @@
-import profileImage from "figma:asset/a1c45635bca5cae5dc4f6244cc488b5103bbb69c.png";
+const profileImage = "/images/profile-alt.jpg";
 
 export function AboutSectionAlt() {
   return (

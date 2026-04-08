@@ -2,7 +2,7 @@ import { Linkedin, Link as LinkIcon } from "lucide-react";
 
 export function ContactSection() {
   return (
-    <div className="min-h-screen bg-black text-white p-12 md:p-16 lg:p-24 flex items-center">
+    <div className="bg-black text-white p-12 md:p-16 lg:p-24">
       <div className="max-w-6xl mx-auto w-full">
         <div className="grid md:grid-cols-2 gap-16">
           <div>
@@ -22,12 +22,12 @@ export function ContactSection() {
           <div className="space-y-8">
             <div>
               <h4 className="text-xs tracking-[0.3em] uppercase text-gray-400 mb-3">Email</h4>
-              <p className="text-lg">sasha.sadikova@gmail.com</p>
+              <a href="mailto:sasha.sadikova@gmail.com" className="text-lg hover:underline">sasha.sadikova@gmail.com</a>
             </div>
             
             <div>
               <h4 className="text-xs tracking-[0.3em] uppercase text-gray-400 mb-3">Phone</h4>
-              <p className="text-lg">+49 (177) 571-6558</p>
+              <a href="https://wa.me/491775716558" target="_blank" rel="noopener noreferrer" className="text-lg hover:underline">+49 (177) 571-6558</a>
             </div>
 
             <div>
@@ -44,7 +44,7 @@ export function ContactSection() {
                   href="https://www.linkedin.com/in/alexandra-sadikova" 
                   target="_blank" 
                   rel="noopener noreferrer"
-                  className="block hover:text-gray-300 transition-colors"
+                  className="block w-fit hover:text-gray-300 transition-colors"
                 >
                   LinkedIn
                 </a>
@@ -52,7 +52,7 @@ export function ContactSection() {
                   href="https://ru.pinterest.com/amabananamama/" 
                   target="_blank" 
                   rel="noopener noreferrer"
-                  className="block hover:text-gray-300 transition-colors"
+                  className="block w-fit hover:text-gray-300 transition-colors"
                 >
                   Pinterest
                 </a>
@@ -66,7 +66,7 @@ export function ContactSection() {
                   href="https://drive.google.com/drive/folders/1jkaP84pHXSagUUg_9W_UGS5NWs7XNPoA?usp=sharing"
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="block hover:text-gray-300 transition-colors"
+                  className="block w-fit hover:text-gray-300 transition-colors"
                 >
                   See more projects
                 </a>
@@ -74,7 +74,7 @@ export function ContactSection() {
                   href="https://heyzine.com/flip-book/aefa90a1a1.html"
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="block hover:text-gray-300 transition-colors"
+                  className="block w-fit hover:text-gray-300 transition-colors"
                 >
                   Student Projects Portfolio
                 </a>

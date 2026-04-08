@@ -1,8 +1,8 @@
-import profileImage from "figma:asset/51ffa9cac28298e0f1659f25d8f790e2a943a1c6.png";
+const profileImage = "/images/profile.jpg";
 
 export function AboutSection() {
   return (
-    <div className="min-h-screen bg-white text-black p-12 md:p-16 lg:p-24 flex items-center">
+    <div className="bg-white text-black p-12 md:p-16 lg:p-24">
       <div className="max-w-6xl mx-auto grid md:grid-cols-2 gap-16 items-center">
         <div className="order-2 md:order-1">
           <h3 className="text-xs tracking-[0.3em] uppercase text-gray-500 mb-8">About Me</h3>

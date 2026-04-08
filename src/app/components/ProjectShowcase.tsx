@@ -11,7 +11,7 @@ interface ProjectShowcaseProps {
 
 export function ProjectShowcase({ images, title, description, driveUrl, year }: ProjectShowcaseProps) {
   return (
-    <div className="min-h-screen bg-white p-12 md:p-16 lg:p-24">
+    <div className="bg-white p-12 md:p-16 lg:p-24">
       <div className="max-w-7xl mx-auto">
         <div className="mb-12">
           <h4 className="text-xs tracking-[0.3em] uppercase text-gray-500 mb-4">Featured Project</h4>
